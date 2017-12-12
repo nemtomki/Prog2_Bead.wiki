@@ -1,5 +1,9 @@
 Welcome to the Prog2_Bead wiki!
-This is the task, we were asked for: Nagybeadandó 2017
+This is the task, we were asked for: 
+
+
+***
+Nagybeadandó 2017
 
 A feladat egy egyszerűsített fordítóprogram, ami tetszőleges számú és méretű aritmetikai kifejezést gépi kód szintű egyszerű lépésekre lebont. A beadandó bemenete egy Aritmetika nyelven írt program és egy vagy két egész szám, ami a használható regiszterek száma és a maximálisan használható párhuzamos értékadások száma (ha csak egy számot adnak meg, akkor a két mennyiség azonos), a kimenete pedig egy Gépikód nyelvű program.
 
